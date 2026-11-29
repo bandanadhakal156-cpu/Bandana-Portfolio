@@ -9,9 +9,19 @@
 <section class="section" id="friedmann-project">
   <div class="wrap">
     <h2>Exploring the Friedmann Equation with Python</h2>
-    <p>I used Python to explore how matter density affects the expansion
-    rate of a flat, matter-only universe. In this model, four times the
-    density gives twice the expansion rate.</p>
+    <p>I wanted to understand how the amount of matter in a given volume of space
+relates to how fast the universe expands. I started with Einstein’s field
+equation, G<sub>μν</sub> + Λg<sub>μν</sub> = (8πG/c⁴)T<sub>μν</sub>,
+which connects the geometry of spacetime to matter and energy. For a flat,
+matter-only universe with Λ = 0, it gives the Friedmann equation
+H² = (8πG/3)ρ, where H is the expansion rate and ρ is the average matter
+density.</p>
+
+<p>In Python, I compared five matter densities with a reference density.
+I took the square root of each density ratio to calculate the relative
+expansion rate, then plotted the results. The point (4, 2) on my graph
+shows that a model universe with four times the reference density has
+twice the reference expansion rate.</p>
     <a href="https://github.com/bandanadhakal156-cpu/Friedmann_Expansion_Bandana.ipynb/blob/main/Friedmann_Expansion_Bandana.ipynb">
       View the Python notebook and graph
     </a>
